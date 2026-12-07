@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'MCP3208_CI_SL'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Microchip", "MCP3208-CI/SL" (!) = "", "SOIC127P600X175-16N", "Small Outline Packages", "579-MCP3208CISL", "https://www.mouser.co.uk/ProductDetail/Microchip-Technology/MCP3208-CI-SL?qs=BYQkrObauitTKFi1HLZPqw%3D%3D", "MCP3208-CI/SL", "https://www.arrow.com/en/products/mcp3208-cisl/microchip-technology.html?utm_currency=USD&region=europe", "12bit A-Dconverter,MCP3208-CI/SL TSSOP16", "http://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf", "1.75 mm"
+END_PART
+
+END.

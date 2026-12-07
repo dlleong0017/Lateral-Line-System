@@ -1,0 +1,51 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "16035660/2/2.50/6/3/1"
+.Creator "SamacSys ECAD Model ABP2MRRT060MDAA5XX"
+.Number "ABP2MRRT060MDAA5XX"
+	..Name "ABP2MRRT060MDAA5XX"
+		...Default
+	..Label "ABP2MRRT060MDAA5XX"
+		...Default
+	..Desc "Board Mount Pressure Sensors BASIC PRESSURE,DIP"
+	..RefPrefix "IC"
+	..TopCell "ABP2MRRT060MDAA5XX"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Honeywell",	"Text"
+	..Prop "Manufacturer_Part_Number",	"ABP2MRRT060MDAA5XX",	"Text"
+	..Prop "Mouser Part Number",	"785-P2MRRT060MDAA5XX",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Honeywell/ABP2MRRT060MDAA5XX?qs=ljCeji4nMDlcYMUBdw6GFg%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"ABP2MRRT060MDAA5XX",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/abp2mrrt060mdaa5xx/honeywell?region=nac",	"Text"
+	..Prop "Description",	"Board Mount Pressure Sensors BASIC PRESSURE,DIP",	"Text"
+	..Prop "Datasheet Link",	"https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/sensors/pressure-sensors/board-mount-pressure-sensors/basic-abp2-series/documents/sps-siot-abp2-series-datasheet-32350268-en.pdf",	"Text"
+	..Prop "Height",	"7.5",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+		...SwapID	"P4"
+		...SwapID	"P5"
+	..Symbol	"SamacSys:ABP2MRRT060MDAA5XX"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"GND"
+			....PinName	"NC_1"
+			....PinName	"VOUT"
+			....PinName	"NC_2"
+			....PinName	"NC_3"
+			....PinName	"VDD"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
+			....PinNumber	"5"
+			....PinNumber	"6"

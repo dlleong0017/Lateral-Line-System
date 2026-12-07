@@ -1,0 +1,18 @@
+.ABP2MRRT060MDAA5XX :1 ;Board Mount Pressure Sensors BASIC PRESSURE,DIP
+ABP2MRRT060MDAA5XX
+*STM IC
+*NGS
+*PLB 1="GND" 2="NC_1" 3="VOUT" 4="NC_2" 5="NC_3" 6="VDD"
+*MXP 6
+*DFN ABP2MRRT060MDAA5XX
+~!Manufacturer_Name (Honeywell)
+~!Manufacturer_Part_Number (ABP2MRRT060MDAA5XX)
+~!Mouser Part Number (785-P2MRRT060MDAA5XX)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Honeywell/ABP2MRRT060MDAA5XX?qs=ljCeji4nMDlcYMUBdw6GFg%3D%3D)
+~!Arrow Part Number (ABP2MRRT060MDAA5XX)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/abp2mrrt060mdaa5xx/honeywell?region=nac)
+~!Link Datasheet (https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/sensors/pressure-sensors/board-mount-pressure-sensors/basic-abp2-series/documents/sps-siot-abp2-series-datasheet-32350268-en.pdf)
+~!Height (7.5mm)
+~!3D_Model (ABP2MRRT060MDAA5XX)
+ABP2MRRT060MDAA5XX
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 

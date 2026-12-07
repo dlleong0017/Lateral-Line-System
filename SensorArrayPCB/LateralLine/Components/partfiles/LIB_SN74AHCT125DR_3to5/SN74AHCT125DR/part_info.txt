@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=SN74AHCT125DR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=14
+Version=1.1
+Released=2021-04-18 06:36:30
+Downloaded=2026-12-07 06:06:40
+3D=Y

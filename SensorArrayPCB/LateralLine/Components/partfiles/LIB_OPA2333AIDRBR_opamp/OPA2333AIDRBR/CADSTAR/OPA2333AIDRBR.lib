@@ -1,0 +1,18 @@
+.OPA2333AIDRBR :1 ;1.8V, 17A, 2 channels, microPower, Precision, Zero Drift CMOS Op Amp
+SON65P300X300X100-9N-D
+*STM IC
+*NGS
+*PLB 1="OUT A" 2="-IN A" 3="+IN A" 4="V-" 5="+IN B" 6="-IN B" 7="OUT B" 8="V+" 9="EP"
+*MXP 9
+*DFN OPA2333AIDRBR
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (OPA2333AIDRBR)
+~!Mouser Part Number (595-OPA2333AIDRBR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/OPA2333AIDRBR?qs=pJP364FAHqRpZMi9vrj2VQ%3D%3D)
+~!Arrow Part Number (OPA2333AIDRBR)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/opa2333aidrbr/texas-instruments.html?utm_currency=USD&region=nac)
+~!Link Datasheet (https://www.ti.com/lit/ds/symlink/opa2333.pdf?ts=1606982025063&ref_url=https%253A%252F%252Fwww.ti.com%252Fstore%252Fti%252Fen%252Fp%252Fproduct%252F%253Fp%253DOPA2333AIDRBR%2526keyMatch%253DOPA2333AIDRBR%2526tisearch%253DSearch-EN-everything%2526usecase%2)
+~!Height (1mm)
+~!3D_Model (OPA2333AIDRBR)
+OPA2333AIDRBR
+1.1!U 2.1!U 3.1!U 4.1!U 9.1!U 8.1!U 7.1!U 6.1!U 5.1!U 

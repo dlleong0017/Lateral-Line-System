@@ -1,0 +1,9 @@
+Manufacturer=Honeywell
+PartNumber=ABP2MRRT060MDAA5XX
+PartCategory=Integrated Circuit
+PackageCategory=Other
+PinCount=6
+Version=1.5
+Released=2022-03-31 09:15:42
+Downloaded=2026-12-07 05:41:07
+3D=Y

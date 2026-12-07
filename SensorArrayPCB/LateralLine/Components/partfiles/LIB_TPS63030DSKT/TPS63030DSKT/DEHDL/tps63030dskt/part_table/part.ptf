@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'TPS63030DSKT'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "TPS63030DSKT" (!) = "", "SON50P250X250X80-11N-D", "Small Outline No-lead", "595-TPS63030DSKT", "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS63030DSKT?qs=ptj1V1atRAofzQ1mIcR%2Fnw%3D%3D", "TPS63030DSKT", "https://www.arrow.com/en/products/tps63030dskt/texas-instruments?utm_currency=USD&region=nac", "Conv DC-DC 1.8V to 5.5V Non-Inv/Inv/Step Up/Step Down Single-Out 1.2V to 5.5V 0.8A 10-Pin WSON EP T/R", "https://www.ti.com/lit/gpn/tps63030?HQS=ti-null-null-sf-df-pf-sep-wwe&DCM=yes", "0.8 mm"
+END_PART
+
+END.

@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=TPS7A2150PQWDRBRQ1
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline No-lead
+PinCount=9
+Version=1.1
+Released=2025-02-07 09:42:21
+Downloaded=2026-12-07 07:06:31
+3D=Y

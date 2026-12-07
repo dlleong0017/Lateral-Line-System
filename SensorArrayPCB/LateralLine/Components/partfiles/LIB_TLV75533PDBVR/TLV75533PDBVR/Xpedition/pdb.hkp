@@ -1,0 +1,48 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "1251669/2/2.50/5/4/1"
+.Creator "SamacSys ECAD Model TLV75533PDBVR"
+.Number "TLV75533PDBVR"
+	..Name "TLV75533PDBVR"
+		...Default
+	..Label "TLV75533PDBVR"
+		...Default
+	..Desc "LDO Voltage Regulators 500-mA, Low IQ, Small Size, Low Dropout Regulator 5-SOT-23 -40 to 125"
+	..RefPrefix "IC"
+	..TopCell "SOT95P280X145-5N"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Texas Instruments",	"Text"
+	..Prop "Manufacturer_Part_Number",	"TLV75533PDBVR",	"Text"
+	..Prop "Mouser Part Number",	"595-TLV75533PDBVR",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TLV75533PDBVR?qs=55YtniHzbhAKEwqeO2xJXQ%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"TLV75533PDBVR",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/tlv75533pdbvr/texas-instruments.html?utm_currency=USD&region=nac",	"Text"
+	..Prop "Description",	"LDO Voltage Regulators 500-mA, Low IQ, Small Size, Low Dropout Regulator 5-SOT-23 -40 to 125",	"Text"
+	..Prop "Datasheet Link",	"http://www.ti.com/lit/gpn/tlv755p",	"Text"
+	..Prop "Height",	"1.45",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+		...SwapID	"P4"
+	..Symbol	"SamacSys:TLV75533PDBVR"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"IN"
+			....PinName	"GND"
+			....PinName	"EN"
+			....PinName	"NC"
+			....PinName	"OUT"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
+			....PinNumber	"5"

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPS7A2150PQWDRBRQ1
+D Linear Voltage Regulator IC Positive Fixed 1 Output 500mA 8-SON (3x3), 18A, 90dB ~ 50dB (100Hz ~ 1MHz), -40C ~ 125C
+K
+F https://www.ti.com/lit/ds/symlink/tps7a21-q1.pdf?ts=1738916081366&ref_url=https%253A%252F%252Fau.mouser.com%252F
+$ENDCMP
+#
+#End Doc Library

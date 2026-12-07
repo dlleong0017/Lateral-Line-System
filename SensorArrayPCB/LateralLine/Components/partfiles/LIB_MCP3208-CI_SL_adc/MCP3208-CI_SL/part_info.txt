@@ -1,0 +1,9 @@
+Manufacturer=Microchip
+PartNumber=MCP3208-CI/SL
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=16
+Version=5.1
+Released=2015-04-16 09:48:08
+Downloaded=2026-12-07 06:05:02
+3D=Y

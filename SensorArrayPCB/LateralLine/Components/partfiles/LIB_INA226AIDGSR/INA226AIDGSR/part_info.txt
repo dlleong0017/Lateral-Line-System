@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=INA226AIDGSR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=10
+Version=6.2
+Released=2016-08-03 20:27:30
+Downloaded=2026-10-29 02:47:14
+3D=Y

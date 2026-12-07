@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'THVD1452D'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "THVD1452D" (!) = "", "SOIC127P600X175-14N", "Small Outline Packages", "595-THVD1452D", "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/THVD1452D?qs=chTDxNqvsymQoAoLFmCxDw%3D%3D", "THVD1452D", "https://www.arrow.com/en/products/thvd1452d/texas-instruments.html?utm_currency=USD&region=asia", "RS-422/RS-485 Interface IC A 595-THVD1452DR", "https://www.arrow.com/en/products/thvd1452d/texas-instruments", "1.75 mm"
+END_PART
+
+END.

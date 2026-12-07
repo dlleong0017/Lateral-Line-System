@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP THVD1452D
+D RS-422/RS-485 Interface IC A 595-THVD1452DR
+K
+F https://www.arrow.com/en/products/thvd1452d/texas-instruments
+$ENDCMP
+#
+#End Doc Library

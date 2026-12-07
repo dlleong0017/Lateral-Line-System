@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "ABP2MRRT060MDAA5XX"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "ABP2MRRT060MDAA5XX")
+        (spec "default")
+    )
+)

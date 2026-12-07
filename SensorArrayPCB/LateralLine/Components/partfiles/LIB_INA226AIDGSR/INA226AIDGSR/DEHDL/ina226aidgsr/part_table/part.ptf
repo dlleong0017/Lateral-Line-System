@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'INA226AIDGSR'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "INA226AIDGSR" (!) = "", "SOP50P490X110-10N", "Small Outline Packages", "595-INA226AIDGSR", "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/INA226AIDGSR?qs=tQG3bEuiOZD4quG3egR36g%3D%3D", "INA226AIDGSR", "https://www.arrow.com/en/products/ina226aidgsr/texas-instruments.html?utm_currency=USD&region=asia", "36-V, Bi-Directional, Ultra-High Accuracy, Low-/High-Side, I2C Out Current/Power Monitor w/ Alert", "https://componentsearchengine.com/Datasheets/1/INA226AIDGSR.pdf", "1.1 mm"
+END_PART
+
+END.

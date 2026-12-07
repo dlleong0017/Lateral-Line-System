@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=OPA2333AIDRBR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline No-lead
+PinCount=9
+Version=1.1
+Released=2020-12-03 09:10:10
+Downloaded=2026-12-07 05:57:58
+3D=Y

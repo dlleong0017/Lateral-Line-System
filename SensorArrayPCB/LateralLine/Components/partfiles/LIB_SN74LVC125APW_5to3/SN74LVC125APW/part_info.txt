@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=SN74LVC125APW
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=14
+Version=5.4
+Released=2015-04-13 16:56:39
+Downloaded=2026-12-07 06:10:19
+3D=Y

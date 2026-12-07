@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ABP2MRRT060MDAA5XX
+D Board Mount Pressure Sensors BASIC PRESSURE,DIP
+K
+F https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/sensors/pressure-sensors/board-mount-pressure-sensors/basic-abp2-series/documents/sps-siot-abp2-series-datasheet-32350268-en.pdf
+$ENDCMP
+#
+#End Doc Library

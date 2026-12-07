@@ -1,0 +1,162 @@
+.FILETYPE CELL_LIBRARY
+.VERSION "02.50"
+.DATE "Monday, December 07, 2026 07:10 AM"
+
+.UNITS MM
+
+.PACKAGE_CELL "SOIC127P600X175-14N"
+ ..PACKAGE_GROUP IC_SOIC
+ ..MOUNT_TYPE SURFACE
+ ..NUMBER_LAYERS 12
+ ..PIN "1"
+  ...XY (-2.712,3.81)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "2"
+  ...XY (-2.712,2.54)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "3"
+  ...XY (-2.712,1.27)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "4"
+  ...XY (-2.712,0)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "5"
+  ...XY (-2.712,-1.27)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "6"
+  ...XY (-2.712,-2.54)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "7"
+  ...XY (-2.712,-3.81)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "8"
+  ...XY (2.712,-3.81)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "9"
+  ...XY (2.712,-2.54)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "10"
+  ...XY (2.712,-1.27)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "11"
+  ...XY (2.712,-0)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "12"
+  ...XY (2.712,1.27)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "13"
+  ...XY (2.712,2.54)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..PIN "14"
+  ...XY (2.712,3.81)
+  ...PADSTACK "r152.5_65"
+  ...ROTATION 0
+  ...PIN_OPTIONS NONE
+ ..TEXT "Ref Des"
+  ...TEXT_TYPE REF_DES
+  ...DISPLAY_ATTR
+   ....XY (0,0)
+   ....TEXT_LYR SILKSCREEN_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST BOTTOM
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..TEXT "Part No"
+  ...TEXT_TYPE PARTNO
+  ...DISPLAY_ATTR
+   ....XY (0,0)
+   ....TEXT_LYR ASSEMBLY_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST TOP
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..PLACEMENT_OUTLINE
+  ...HEIGHT 1.75
+  ...UNDERSIDE_SPACE 0
+  ...DISPLAY_WIDTH 0
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.05
+   ....XY (-3.725, 4.625)
+          (3.725, 4.625)
+          (3.725, -4.625)
+          (-3.725, -4.625)
+          (-3.725, 4.625)
+ ..ASSEMBLY_OUTLINE
+  ...DISPLAY_WIDTH 0.1
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-1.95, 4.325)
+          (1.95, 4.325)
+          (1.95, -4.325)
+          (-1.95, -4.325)
+          (-1.95, 4.325)
+ ..ASSEMBLY_OUTLINE
+  ...DISPLAY_WIDTH 0.1
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-1.95, 3.055)
+          (-0.68, 4.325)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-1.6, 4.325)
+          (1.6, 4.325)
+          (1.6, -4.325)
+          (-1.6, -4.325)
+          (-1.6, 4.325)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-3.475, 4.485)
+          (-1.95, 4.485)

@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "TPS63030DSKT"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-11-17-19:37:37)
+    (mountForm default
+        (footprintRef "SON50P250X250X80-11N-D")
+        (spec "System")
+    )
+)

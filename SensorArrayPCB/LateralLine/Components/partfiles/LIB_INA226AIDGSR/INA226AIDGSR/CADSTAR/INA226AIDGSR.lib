@@ -1,0 +1,18 @@
+.INA226AIDGSR :1 ;36-V, Bi-Directional, Ultra-High Accuracy, Low-/High-Side, I2C Out Current/Power Monitor w/ Alert
+SOP50P490X110-10N
+*STM IC
+*NGS
+*PLB 1="A1" 2="A0" 3="ALERT" 4="SDA" 5="SCL" 6="VS" 7="GND" 8="VBUS" 9="IN-" 10="IN+"
+*MXP 10
+*DFN INA226AIDGSR
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (INA226AIDGSR)
+~!Mouser Part Number (595-INA226AIDGSR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/INA226AIDGSR?qs=tQG3bEuiOZD4quG3egR36g%3D%3D)
+~!Arrow Part Number (INA226AIDGSR)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/ina226aidgsr/texas-instruments.html?utm_currency=USD&region=asia)
+~!Link Datasheet (https://componentsearchengine.com/Datasheets/1/INA226AIDGSR.pdf)
+~!Height (1.1mm)
+~!3D_Model (INA226AIDGSR)
+INA226AIDGSR
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 10.1!U 9.1!U 8.1!U 7.1!U 6.1!U 

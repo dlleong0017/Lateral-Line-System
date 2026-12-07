@@ -1,0 +1,164 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "ABP2MRRT060MDAA5XX"
+   (description "Board Mount Pressure Sensors BASIC PRESSURE,DIP")
+   (family "ANA")
+   (package "ABP2MRRT060MDAA5XX")
+   (attribute "Datasheet Link" "https://prod-edam.honeywell.com/content/dam/honeywell-edam/sps/siot/en-us/products/sensors/pressure-sensors/board-mount-pressure-sensors/basic-abp2-series/documents/sps-siot-abp2-series-datasheet-32350268-en.pdf")
+   (attribute "Geometry.Height" "7.5mm")
+   (attribute "Manufacturer_Name" "Honeywell")
+   (attribute "Manufacturer_Part_Number" "ABP2MRRT060MDAA5XX")
+   (attribute "Mouser Part Number" "785-P2MRRT060MDAA5XX")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Honeywell/ABP2MRRT060MDAA5XX?qs=ljCeji4nMDlcYMUBdw6GFg%3D%3D")
+   (attribute "Arrow Part Number" "ABP2MRRT060MDAA5XX")
+   (attribute "Arrow Price/Stock" "https://www.arrow.com/en/products/abp2mrrt060mdaa5xx/honeywell?region=nac")
+   (gate
+    (symbol "ABP2MRRT060MDAA5XX")
+    (pin "GND" 1 PS)
+    (pin "NC_1" 2 PS)
+    (pin "VOUT" 3 PS)
+    (pin "NC_2" 4 PS)
+    (pin "NC_3" 5 PS)
+    (pin "VDD" 6 PS)
+   )
+  )
+  (symbol "ABP2MRRT060MDAA5XX"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 900 100) (pt 900 -300) (pt 200 -300) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1100 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1100 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1100 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "ABP2MRRT060MDAA5XX"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -4.1 5.5)
+      (pt 4.1 5.5)
+      (pt 4.1 -5.5)
+      (pt -4.1 -5.5)
+      (pt -4.1 5.5))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.1 7.175)
+      (pt 9.75 7.175)
+      (pt 9.75 -7.175)
+      (pt -5.1 -7.175)
+      (pt -5.1 7.175))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt 4.1 0.5)
+      (pt 7.1 0.5)
+      (pt 7.1 0)
+      (pt 8.75 0.5)
+      (pt 8.75 1.5)
+      (pt 7.1 2)
+      (pt 7.1 1.5)
+      (pt 4.1 1.5))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt 4.1 -1)
+      (pt 7.1 -1)
+      (pt 7.1 -0.5)
+      (pt 8.75 -1)
+      (pt 8.75 -2)
+      (pt 7.1 -2.5)
+      (pt 7.1 -2)
+      (pt 4.1 -2))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -3.3 5.5)
+      (pt -4.1 5.5)
+      (pt -4.1 -5.5)
+      (pt -3.3 -5.5))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 3.3 5.5)
+      (pt 4.1 5.5)
+      (pt 4.1 -5.5)
+      (pt 3.3 -5.5))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.6 -6.5)
+      (arc (pt -2.600 -6.500) (pt -2.650 -6.600) (pt -2.550 -6.500) (start 180.0) (sweep 90.0))
+      (pt -2.6 -6.6)
+      (arc (pt -2.600 -6.600) (pt -2.650 -6.600) (pt -2.550 -6.500) (start 180.0) (sweep -90.0))
+      (pt -2.6 -6.5))))
+   (leg 1 (pt -2.540 -5.300) (padstack 0))
+   (leg 2 (pt 0.000 -5.300) (padstack 0))
+   (leg 3 (pt 2.540 -5.300) (padstack 0))
+   (leg 4 (pt 2.540 5.300) (padstack 0))
+   (leg 5 (pt 0.000 5.300) (padstack 0))
+   (leg 6 (pt -2.540 5.300) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 0.650 1.750 0 0 90.000))
+   )
+   (model "ABP2MRRT060MDAA5XX.stp"
+    (euler 0 0 90)
+    (offset 0 0 3.799999952316284)
+   )
+  )
+ )
+)

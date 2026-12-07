@@ -1,0 +1,18 @@
+.SN74LVC125APW :1 ;Quadruple Bus Buffer Gate With 3-State Outputs
+SOP65P640X120-14N
+*STM IC
+*NGS
+*PLB 1="1'OE'" 2="1A" 3="1Y" 4="2'OE'" 5="2A" 6="2Y" 7="GND" 8="3Y" 9="3A" 10="3'OE'" 11="4Y" 12="4A" 13="4'OE'" 14="VCC"
+*MXP 14
+*DFN SN74LVC125APW
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (SN74LVC125APW)
+~!Mouser Part Number (595-SN74LVC125APW)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/SN74LVC125APW?qs=dT9u2OTAaVWiVMpIt3mBKA%3D%3D)
+~!Arrow Part Number (SN74LVC125APW)
+~!Link Arrow Price/Stock (https://www.arrow.com/en/products/sn74lvc125apw/texas-instruments.html?utm_currency=USD&region=nac)
+~!Link Datasheet (http://www.ti.com/lit/ds/symlink/sn74lvc125a.pdf)
+~!Height (1.2mm)
+~!3D_Model (SN74LVC125APW)
+SN74LVC125APW
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 14.1!U 13.1!U 12.1!U 11.1!U 10.1!U 9.1!U 8.1!U 

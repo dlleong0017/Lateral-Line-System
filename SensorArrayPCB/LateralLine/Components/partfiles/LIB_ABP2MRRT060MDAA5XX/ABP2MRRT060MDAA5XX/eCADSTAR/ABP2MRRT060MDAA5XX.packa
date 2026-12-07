@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "ABP2MRRT060MDAA5XX"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2022-03-31-09:15:42)
+    (mountForm default
+        (footprintRef "ABP2MRRT060MDAA5XX")
+        (spec "System")
+    )
+)
