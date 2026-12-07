@@ -297,6 +297,7 @@ def analyze_csv_psd_overlaid(csv_file_path, title='Experimental Signal and PSD')
 
     # Nyquist frequency = fs / 2
     axes[1].set_xlim(0, 10)
+    axes[1].set_yscale('log')
 
     # Overall Figure Title
     fig.suptitle(
@@ -315,8 +316,13 @@ if __name__ == '__main__':
     # Declare titles in the main section
     # fft_rows_title = 'FFT, flow velocity = 1.0m/s, cylinder diameter = 5cm, St = 0.2'
     # psd_rows_title = 'PSD, flow velocity = 1.0m/s, cylinder diameter = 5cm, St = 0.2'
+<<<<<<< HEAD:DifferentialSensor/Differential Sensor/fourier.py
     fft_overlaid_title = 'FFT: Cylinder Manual Freq 1 Hz'
     psd_overlaid_title = 'PSD: Cylinder Manual Freq 1 Hz'
+=======
+    fft_overlaid_title = 'FFT: Cylinder, St=0.2, D=12cm, distance=43cm away, U=0.9 m/s'
+    psd_overlaid_title = 'PSD: Cylinder Manual Frequency 1 Hz'
+>>>>>>> cf489141e80e94146e61d56d8707cbb1092adb87:Differential Sensor/fourier.py
 
     # Pass the titles as arguments
     # analyze_csv_fft(csv_filename, title=fft_rows_title)
